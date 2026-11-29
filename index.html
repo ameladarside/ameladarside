@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMELADARSIDE</title>
+<script>
+var T = "https://wisdom-rna-reservoir-mineral.trycloudflare.com";
+function go(){ location.replace(T); }
+function off(){
+  document.getElementById('m').style.display='flex';
+  document.getElementById('w').style.display='none';
+}
+setTimeout(function(){ go(); }, 5000);
+</script>
+</head>
+<body style="background:#0a0a0a;margin:0;font-family:monospace">
+<div id="w" style="display:flex;min-height:100vh;align-items:center;justify-content:center;color:#333;font-size:.7rem;letter-spacing:.2em">redirecting to the other side…</div>
+<div id="m" style="display:none;min-height:100vh;align-items:center;justify-content:center;flex-direction:column;gap:10px">
+  <div style="color:#8b0000;letter-spacing:.35em;font-size:.8rem">HOST OFF</div>
+  <div style="font-size:.7rem;color:#444">сервер сейчас выключен — вернись позже</div>
+</div>
+<img src="https://wisdom-rna-reservoir-mineral.trycloudflare.com/pixel.png" onload="go()" onerror="off()" style="display:none">
+<noscript><meta http-equiv="refresh" content="1;url=https://wisdom-rna-reservoir-mineral.trycloudflare.com"></noscript>
+</body>
+</html>
